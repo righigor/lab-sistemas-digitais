@@ -28,9 +28,9 @@ Cada atividade estará organizada em sua própria pasta contendo as resoluções
 
 ## 🗂 Atividades
 
-- [Lista 01](./lista-01)
-- [Lista 02](./lista-02)
-- [Lista 03](./lista-03)
+- [aula 01](./aula-01)
+- [aula 02](./aula-02)
+- [aula 03](./aula-03)
 
 ---
 
@@ -38,15 +38,15 @@ Cada atividade estará organizada em sua própria pasta contendo as resoluções
 
 ```bash
 📦 lab-sistemas-digitais
-├── 📁 lista-01
-│   ├── lista.pdf
+├── 📁 aula-01
+│   ├── lista-01.pdf
 │   ├── resolucoes.md
 │   └── imagens/
-├── 📁 lista-02
-│   ├── lista.pdf
+├── 📁 aula-02
+│   ├── lista-02.pdf
 │   ├── resolucoes.md
 │   └── imagens/
-├── 📁 lista-03
+├── 📁 aula-03
 │   └── ...
 └── README.md
 ```
