@@ -1,0 +1,58 @@
+# =========================
+# Quartus Prime
+# =========================
+
+# Arquivos de compilação
+*.rpt
+*.summary
+*.smsg
+*.pin
+*.sof
+*.pof
+*.jic
+*.qws
+*.qdf
+*.qar
+*.done
+*.hex
+
+# Banco de dados do Quartus
+db/
+incremental_db/
+
+# Arquivos temporários
+*.bak
+*.tmp
+*.log
+
+# Simulação
+simulation/
+modelsim/
+*.vcd
+*.wlf
+
+# Arquivos de saída
+output_files/
+
+# =========================
+# Sistema operacional
+# =========================
+
+# Linux / Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# =========================
+# Editor / IDE
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+# Outros
+# =========================
+
+*.swp
